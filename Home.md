@@ -6,6 +6,7 @@ kubeadm și 32 de scenarii în stilul examenului, cu verificare automată. Codul
 
 ## Pentru învățat
 - [Arhitectura](Arhitectura): schema clusterului din laborator, cu simptome și scenarii
+- [Cluster tipic](Cluster-tipic): cum arată un cluster de producție, cu 3 noduri de control
 - [Teorie](Teorie): conceptele pe tot curriculumul și *de ce* funcționează așa
 - [Tips](Tips): setup-ul din primele minute ale examenului, tabelul „unde te uiți când ceva e stricat", path-uri
 - [Etcd](Etcd): backup și restore (etcdctl vs etcdutl în 3.6)

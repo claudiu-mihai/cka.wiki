@@ -2,6 +2,7 @@
 
 **Învățat**
 - [Arhitectura](Arhitectura)
+- [Cluster tipic](Cluster-tipic)
 - [Teorie](Teorie)
 - [Tips](Tips)
 - [Etcd](Etcd)

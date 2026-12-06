@@ -1,6 +1,7 @@
 **[CKA lab](Home)**
 
 **Învățat**
+- [Arhitectura](Arhitectura)
 - [Teorie](Teorie)
 - [Tips](Tips)
 - [Etcd](Etcd)

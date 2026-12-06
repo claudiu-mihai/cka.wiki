@@ -5,6 +5,7 @@ kubeadm și 32 de scenarii în stilul examenului, cu verificare automată. Codul
 [repo](https://github.com/claudiu-mihai/cka). README-ul explică cum pornești laboratorul.
 
 ## Pentru învățat
+- [Arhitectura](Arhitectura): schema clusterului din laborator, cu simptome și scenarii
 - [Teorie](Teorie): conceptele pe tot curriculumul și *de ce* funcționează așa
 - [Tips](Tips): setup-ul din primele minute ale examenului, tabelul „unde te uiți când ceva e stricat", path-uri
 - [Etcd](Etcd): backup și restore (etcdctl vs etcdutl în 3.6)
